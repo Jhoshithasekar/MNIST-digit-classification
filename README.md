@@ -9,6 +9,7 @@ This repository contains my learning journey and practical implementations of De
 The main goal of this repository is to understand and implement deep learning concepts through hands-on projects using different datasets.
 
 🛠️ Technologies Used
+
 Python
 Google Colab
 TensorFlow
@@ -17,27 +18,34 @@ NumPy
 Matplotlib
 Pandas
 Scikit-learn
+
 📂 Projects
+
 1. MNIST Handwritten Digit Classification
-Classifying handwritten digits from 0 to 9.
-Implemented using Artificial Neural Networks (ANN).
-Used ReLU and Softmax activation functions.
-Evaluated model performance using accuracy and predictions.
+2.Classifying handwritten digits from 0 to 9.
+3.Implemented using Artificial Neural Networks (ANN).
+4.Used ReLU and Softmax activation functions.
+5.Evaluated model performance using accuracy and predictions.
+
 🎯 Learning Objectives
+
 Understanding Artificial Neural Networks (ANN).
 Learning activation functions such as ReLU, Sigmoid, Softmax, and Tanh.
 Understanding loss functions and optimizers.
 Training and testing deep learning models.
 Evaluating model accuracy and performance.
 Working with real-world datasets.
+
 🚀 Tools and Platforms
 Google Colab for coding and model training.
 GitHub for project management and version control.
+
 📌 Future Plans
 
 I will continue adding more deep learning projects, including CNNs, RNNs, LSTMs, image classification, and other machine learning applications.
 
 👩‍💻 Author
+
 Jhoshitha Sekar
 
 
